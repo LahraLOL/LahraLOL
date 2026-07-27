@@ -2,11 +2,11 @@
 
 <div align="center">
 
-# ⚡ zahralol
+# ⚡ LahraLOL
 
 ### Cyberpunk Operator
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,100:00F7FF&height=260&section=header&text=zahralol&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,100:00F7FF&height=260&section=header&text=LahraLOL&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" />
 
 <br/>
 
@@ -47,7 +47,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=zahralol&theme=radical&no-frame=true&margin-w=12&row=1" />
+<img src="https://github-profile-trophy.vercel.app/?username=LahraLOL&theme=radical&no-frame=true&margin-w=12&row=1" />
 
 </div>
 
